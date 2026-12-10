@@ -31,3 +31,10 @@ Route::get('/master-items/delete/{id}', [App\Http\Controllers\MasterItemsControl
 
 
 Route::get('/master-items/update-random-data', [App\Http\Controllers\MasterItemsController::class, 'updateRandomData']);
+
+Route::get('/kategori-items', [App\Http\Controllers\KategoriItemsController::class, 'index'])->name('index');
+Route::post('/kategori-items/store', [App\Http\Controllers\KategoriItemsController::class, 'store'])->name('store');
+Route::put('/kategori-items/update/{id}', [App\Http\Controllers\KategoriItemsController::class, 'update'])->name('update');
+Route::delete('/kategori-items/{id}/destroy', [App\Http\Controllers\KategoriItemsController::class, 'destroy'])->name('destroy');
+Route::get('/kategori-items/create', [App\Http\Controllers\KategoriItemsController::class, 'create'])->name('create');
+Route::get('/kategori-items/edit/{id}', [App\Http\Controllers\KategoriItemsController::class, 'edit'])->name('edit');
